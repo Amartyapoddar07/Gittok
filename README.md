@@ -77,7 +77,7 @@ before a high-traffic or commercial launch.
 
 ## Images and bundled data
 
-- `docs/assets/gittok-preview.svg` is the original, lightweight project-preview
+- `gittok-preview.svg` is the original, lightweight project-preview
 	illustration used above. It is not a screenshot and adds no image-library
 	dependency to the app.
 - Repository profile pictures are loaded from the avatar URLs in the bundled
@@ -111,7 +111,7 @@ app.
 | `App.tsx` | React Native screens, feed, filters, state, and GitHub requests |
 | `app.json` | Expo app identity and iOS, Android, and web configuration |
 | `gittok-preview.svg` | README preview artwork |
-| `repos.json`, `featured_repos.json`, `topics.json`, `taste_deck.json` | Bundled JSON datasets used by the React Native app |
+| `flutter_app/assets/data/` | Bundled JSON datasets used by the React Native app |
 | Local migration workspace | The old Flutter source is kept locally as a reference; it is not part of this Expo app or required at runtime |
 | `server.js`, `fetch.py` | Older Express/data-generation tooling; not needed to run the mobile app |
 
