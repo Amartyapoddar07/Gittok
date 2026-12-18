@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "GitTok",
+    "slug": "gittok",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "gittok",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "dev.gittok.app"
+    },
+    "android": {
+      "package": "dev.gittok.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#080b10"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "name": "GitTok"
+    }
+  }
+}

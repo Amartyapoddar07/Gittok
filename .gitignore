@@ -1,0 +1,20 @@
+# Node
+node_modules/
+.expo/
+web-build/
+dist/
+npm-debug.log*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment / secrets
+.env
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
