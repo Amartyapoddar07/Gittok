@@ -8,7 +8,7 @@ forks, topics, and a README preview—so you can get a feel for a project withou
 leaving the feed. Star interesting repos, share them, tune the feed, and keep
 scrolling.
 
-![GitTok app preview](docs/assets/gittok-preview.svg)
+![GitTok app preview](gittok-preview.svg)
 
 *Illustrated preview of the app interface; repository details in the mock card
 are sample content, not a live repository.*
@@ -110,8 +110,8 @@ app.
 | --- | --- |
 | `App.tsx` | React Native screens, feed, filters, state, and GitHub requests |
 | `app.json` | Expo app identity and iOS, Android, and web configuration |
-| `docs/assets/` | README preview artwork |
-| `flutter_app/assets/data/` | Bundled JSON datasets used by the React Native app |
+| `gittok-preview.svg` | README preview artwork |
+| `repos.json`, `featured_repos.json`, `topics.json`, `taste_deck.json` | Bundled JSON datasets used by the React Native app |
 | Local migration workspace | The old Flutter source is kept locally as a reference; it is not part of this Expo app or required at runtime |
 | `server.js`, `fetch.py` | Older Express/data-generation tooling; not needed to run the mobile app |
 

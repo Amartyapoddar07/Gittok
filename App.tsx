@@ -17,10 +17,10 @@ import {
   useWindowDimensions,
 } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import repositoryData from './flutter_app/assets/data/repos.json';
-import featuredData from './flutter_app/assets/data/featured_repos.json';
-import topicData from './flutter_app/assets/data/topics.json';
-import tasteData from './flutter_app/assets/data/taste_deck.json';
+import repositoryData from './repos.json';
+import featuredData from './featured_repos.json';
+import topicData from './topics.json';
+import tasteData from './taste_deck.json';
 
 type Repo = {
   id: string;
